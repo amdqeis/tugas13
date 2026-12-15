@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daftar Tugas</title>
+  </head>
+  <body>
+    <main>
+      <h1>Daftar Tugas</h1>
+
+      <form id="task-form">
+        <fieldset disabled>
+          <label for="title">Tugas baru</label>
+          <div class="form-row">
+            <input id="title" name="title" type="text" required maxlength="100" placeholder="Contoh: Baca materi SaaS">
+            <button type="submit">Tambah</button>
+          </div>
+        </fieldset>
+      </form>
+
+      <p id="status" role="status">Memuat tugas...</p>
+      <ul id="tasks" aria-label="Daftar tugas"></ul>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
